@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Immersion Empire Blueprint by Daby</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #020617; /* slate-950 */
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #f59e0b;
+            border-radius: 10px;
+        }
+
+        .glass-header {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .expression-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .expression-card:hover {
+            border-color: #475569;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="text-slate-100 selection:bg-amber-500/30">
+
+    <!-- Header -->
+    <header class="glass-header sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <h1 class="text-2xl font-black tracking-tighter text-amber-500 uppercase">
+                Immersion Empire Blueprint <span class="text-slate-400 font-light text-sm italic normal-case ml-2 inline-flex items-center gap-1">by Daby</span>
+            </h1>
+            <div class="flex gap-4 text-xs font-bold uppercase tracking-widest text-slate-400">
+                <span class="flex items-center gap-1">
+                    <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div> 
+                    Live Training
+                </span>
+                <span class="border-l border-slate-700 pl-4 italic">Natural English Focus</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 py-12">
+        <!-- Hero Section -->
+        <div class="mb-12">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">Walkthrough: Real Scenes in Life</h2>
+            <p class="text-slate-400 text-lg">Stop translating. Start feeling the context. We don't learn grammar here; we learn <span class="text-amber-500 font-semibold underline decoration-2 underline-offset-4">moments</span>.</p>
+        </div>
+
+        <!-- Content Container -->
+        <div id="content-root">
+            <!-- JavaScript will inject sections here -->
+        </div>
+
+        <!-- Reference Section -->
+        <div class="mt-32 pt-12 border-t border-slate-800">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-500">
+                    <i class="fas fa-book-open text-xl"></i>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-black uppercase tracking-tight">Linguistic Inventory</h2>
+                    <p class="text-slate-500 text-sm">Quick reference of all expressions used in this session</p>
+                </div>
+            </div>
+
+            <div id="reference-root" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- JavaScript will inject reference cards here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 py-16 border-t border-slate-800 mt-20 text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <p class="text-slate-500 text-sm mb-4">You are currently in the immersive portal of</p>
+            <div class="text-amber-500 font-black text-2xl tracking-tighter uppercase mb-2">Immersion Empire Blueprint</div>
+            <p class="text-slate-600 text-xs tracking-widest uppercase">Mastering Real English for Brazilians</p>
+            <div class="mt-8 flex justify-center gap-6">
+                <div class="w-12 h-12 rounded-full border border-slate-700 flex items-center justify-center text-slate-400 hover:text-amber-500 hover:border-amber-500 transition-all cursor-pointer">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="w-12 h-12 rounded-full border border-slate-700 flex items-center justify-center text-slate-400 hover:text-amber-500 hover:border-amber-500 transition-all cursor-pointer">
+                    <i class="fas fa-calendar"></i>
+                </div>
+                <div class="w-12 h-12 rounded-full border border-slate-700 flex items-center justify-center text-slate-400 hover:text-amber-500 hover:border-amber-500 transition-all cursor-pointer">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const expressionsData = [
+            {
+                category: "The Initial Contact: Greetings",
+                items: [
+                    {
+                        pt: "Oi/Olá!",
+                        en: "Hi there / Hello there",
+                        scenario: "Imagine you want to say in Portuguese, 'Oi/Olá', but you want to sound more natural and welcoming during a casual & friendly encounter.",
+                        extraSituations: [
+                            { situ: "Greeting a group (at work, in the office, at a social event) in the morning", exp: "Morning guys! = very friendly and acquainted" },
+                            { situ: "A very informal 'Oi/olá' (common in the UK & some countries)", exp: "Hiya!" },
+                            { situ: "A very informal 'Oi/olá' (common in the US & some countries)", exp: "Hey!" },
+                            { situ: "Classic formal greeting - all situations", exp: "Good morning" }
+                        ],
+                        frequency: 95,
+                        customScenarioBoxes: [
+                            { label: "Morning, morning!", content: "Morning, morning! It's good to see everyone." },
+                            { label: "Hey / Hi + buddy", content: "Hi buddy! - buddy means friend - do not say 'Hi friend or Hi my friend for (oi amigo/oi amigão )'" }
+                        ],
+                        teacherNote: "Teacher's Tip: Use 'Hiya' or 'Hey' very friendly and colloquial. 'Hi there' and 'Hello there' are more versatile and can be used in both formal and informal contexts."
+                    },
+                    {
+                        pt: "Tudo bem? / E aí?",
+                        en: "How're you doing? / How's it going?",
+                        scenario: "Imagine you want to say in Portuguese, 'Tudo bem? / tudo joia? / Como vai?', but focusing on the current moment or activity.",
+                        extraSituations: [
+                            { situ: "Short, casual check-in", exp: " You, alright? / All good? - curto e informal e amigável" },
+                            { situ: "Checking on a friend's health/vibe", exp: "You well? - especial para perguntas informais sobre o bem-estar de um amigo" } 
+                        ],
+                        frequency: 88,
+                        customScenarioBoxes: [
+                            { label: "Casual Check-in Practice", content: "What's up? - very casual and friendly - only to peers and close friends" },
+                            { label: "Meeting a Friend Practice", content: "How do you do? - formal way to greet a friend you haven't seen in a while - business people" }
+                        ],
+                        teacherNote: "Note: When someone asks 'How's it going?', they aren't always looking for a long story. A simple answer 'Good, you?' is often the perfect social response.  Be careful to say 'whatsup' and not 'what's up or What's APP."
+                    }
+                ]
+            },
+            {
+                category: "Responding naturally with instinct",
+                items: [
+                    {
+                        pt: "Estou bem, e você?",
+                        en: "I am DOING fine / I am good / I am great",
+                        scenario: "Imagine you want to say in Portuguese, 'Estou bem / Tudo bem / Tudo ótimo', without sounding like a textbook and a robot.",
+                        extraSituations: [
+                            { situ: "Asking back formally", exp: "And what about YOURSELF? - YOURSELF IS THE PERSON YOU ARE TALKING TO IN A RESPECTFUL WAY" },
+                            { situ: "Asking back casually", exp: "And you? - MORE FRIENDLY AND CASUAL" }
+                        ],
+                        frequency: 92,
+                        customScenarioBoxes: [
+                            { label: "Positive Response Practice", content: "Ex: I'm great, things are moving fast today!" },
+                            { label: "Asking Back Practice", content: "Ex: Doing fine, thanks. And what about yourself? (Observe that I wrote 'doing fine')" }
+                        ],
+                        teacherNote: "Observation: Avoid 'I'm fine' if you want to sound enthusiastic. 'Not too bad!' is very common in English to say 'estou bem! tudo bem!'."
+                    }
+                ]
+            },
+            {
+                category: "The Follow-up: Interest in Life",
+                items: [
+                    {
+                        pt: "Como foi o fim de semana? / E aí, como foi o final de semana?",
+                        en: "How DID the weekend GO? / How was your weekend? - This structure is catchy and very common in English, it can be used for many situations.",
+                        scenario: "Imagine you want to say in Portuguese, 'Como foi (um evento / dia / momento)...', to ask about a specific event that just finished.",
+                        extraSituations: [
+                            { situ: "Asking about school", exp: "How did school go?" },
+                            { situ: "Asking about a work meeting", exp: "How did the meeting go?" },
+                            { situ: "Asking about a football game", exp: "How did the match go?" },
+                            { situ: "Asking about their general day", exp: "How did your day go?" }
+                        ],
+                        frequency: 85,
+                        customScenarioBoxes: [
+                            { label: "Event Inquiry Practice", content: "Ex: How did the presentation go? I heard it was tough (= difficult)." },
+                            { label: "Daily Interest Practice", content: "Ex: How did your day go? Hope it wasn't too stressful." }
+                        ],
+                        teacherNote: "Teacher's Tip: Use 'How did ... go?' for any activity.  Learn to say this advanced grammar sentence structure 'How did (algo) go?' It's the most natural way to show interest in someone's results."
+                    }
+                ]
+            },
+            {
+                category: "Small Talk: The Weather - O tempo",
+                items: [
+                    {
+                        pt: "Como está o tempo?",
+                        en: "What's the weather like?",
+                        scenario: "Imagine you want to say in Portuguese, 'Como está o tempo lá fora?', specifically in a place like London or right now.",
+                        extraSituations: [
+                            { situ: "Asking about London specifically", exp: "What's the weather like in London?" },
+                            { situ: "Asking about current outside conditions", exp: "What's the weather like out there (= fora)?" },
+                            { situ: "Asking about a season", exp: "What's the weather like in summer in Bahia?" },
+                            { situ: "Checking the forecast - previsão do tempo", exp: "What's the weather like next week in Santos?" }
+                        ],
+                        frequency: 70,
+                        customScenarioBoxes: [
+                            { label: "Current Conditions Practice", content: "Ex: What's the weather like out there? Should I bring a coat?" },
+                            { label: "Location Specific Practice", content: "Ex: What's the weather like in New York THIS TIME OF THE YEAR (= NESTA EPOCA DO ANO)" }
+                        ],
+                        teacherNote: "Observation: Small talk about the weather learn to say 'What's the weather like (+ PLACE - lugar)?'. Master this to start any conversation."
+                    }
+                ]
+            },
+            {
+                category: "Closing the Deal: Farewells",
+                items: [
+                    {
+                        pt: "Combinado! / Até mais! / Até logo!",
+                        en: "See you there (Common to say; Combinado / Fechado / Te vejo lá) / Catch you!",
+                        scenario: "Imagine you want to say in Portuguese, 'Combinado', when finalizing a meeting spot.",
+                        extraSituations: [
+                            { situ: "A very casual 'Tchau'", exp: "Ciya! - very friendly way to say goodbye and very informal" },
+                            { situ: "I'll talk to you later", exp: "Catch you later! - very casual way to say goodbye" }
+                        ],
+                        frequency: 80,
+                        customScenarioBoxes: [
+                            { label: "Agreement Practice", content: "Ex: Perfect, see you there at 8!" },
+                            { label: "Quick Exit Practice", content: "Ex: Catch you later, gotta run!" }
+                        ],
+                        teacherNote: "Final Note: 'Catch or see you later' implies you actually intend to see or speak to them again soon. It's very warm. Be careful with 'See you there' is the best translation for 'combinado' - after agreeing to the time/date."
+                    }
+                ]
+            }
+        ];
+
+        function renderApp() {
+            const root = document.getElementById('content-root');
+            const refRoot = document.getElementById('reference-root');
+            let mainHtml = '';
+            let refHtml = '';
+
+            expressionsData.forEach((section, sIdx) => {
+                // Section Header for Main Content
+                mainHtml += `
+                    <div class="mb-20">
+                        <h3 class="text-xs uppercase tracking-[0.3em] text-amber-600 font-black mb-8 flex items-center gap-3">
+                            <div class="h-px w-10 bg-amber-600"></div>
+                            ${section.category}
+                        </h3>
+                        <div class="space-y-10">
+                `;
+
+                section.items.forEach((item, iIdx) => {
+                    const itemId = `input-${sIdx}-${iIdx}`;
+                    const noteId = `note-${sIdx}-${iIdx}`;
+                    
+                    // Main Practice Card
+                    mainHtml += `
+                        <div class="expression-card bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-10 shadow-2xl">
+                            <!-- Scenario -->
+                            <div class="mb-8">
+                                <div class="flex items-start gap-3 mb-3">
+                                    <i class="fas fa-comment-dots text-amber-500 mt-1"></i>
+                                    <p class="text-slate-400 italic leading-relaxed">
+                                        Imagine you want to say in Portuguese, 
+                                        <span class="text-slate-100 font-semibold not-italic">"${item.pt}"</span>, 
+                                        what would you say in English?
+                                    </p>
+                                </div>
+                                <p class="text-slate-500 pl-8 text-sm">— ${item.scenario}</p>
+                            </div>
+
+                            <!-- Core Expressions -->
+                            <div class="flex flex-col gap-4 mb-8">
+                                <button class="group w-full text-left bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-4 px-8 rounded-xl transition-all flex justify-between items-center shadow-lg shadow-amber-500/10">
+                                    <span class="text-xl md:text-2xl">${item.en}</span>
+                                    <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                                </button>
+                                <button class="w-full text-left border border-amber-500/20 bg-amber-500/5 text-amber-400 font-bold py-3 px-8 rounded-xl flex justify-between items-center text-sm">
+                                    <span>${item.en} = ${item.pt}</span>
+                                    <span class="text-[10px] uppercase tracking-tighter opacity-50">Natural Equivalence</span>
+                                </button>
+                            </div>
+
+                            <!-- Secondary Situations -->
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                                ${item.extraSituations.map(extra => `
+                                    <div class="bg-slate-800/40 p-5 rounded-xl border border-slate-700/30 hover:bg-slate-800 transition-colors">
+                                        <p class="text-[10px] uppercase text-slate-500 font-black mb-2 tracking-widest">${extra.situ}</p>
+                                        <p class="text-amber-100 font-mono text-lg">${extra.exp}</p>
+                                    </div>
+                                `).join('')}
+                            </div>
+
+                            <!-- Custom Scenario Boxes -->
+                            ${item.customScenarioBoxes ? `
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                                    ${item.customScenarioBoxes.map((box, bIdx) => `
+                                        <div class="p-5 bg-slate-950/70 border-l-4 border-amber-500 rounded-r-xl">
+                                            <label class="text-[10px] uppercase text-amber-500 font-black mb-2 block tracking-widest">${box.label}</label>
+                                            <textarea 
+                                                id="custom-${itemId}-${bIdx}"
+                                                rows="3"
+                                                class="w-full bg-transparent border-none focus:ring-0 text-slate-200 font-medium text-sm placeholder:text-slate-800 resize-none custom-scrollbar"
+                                            >${box.content}</textarea>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            ` : ''}
+
+                            <!-- Notes Practice Box (Teacher Observations) -->
+                            <div class="mb-10 p-5 bg-slate-950/50 border-2 border-dashed border-amber-500/30 rounded-xl relative overflow-hidden group">
+                                <div class="absolute -right-2 -top-2 text-amber-500/10 text-4xl transform rotate-12 group-hover:rotate-0 transition-transform">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <label class="text-[10px] uppercase text-amber-400 font-black mb-3 block tracking-[0.2em] flex items-center gap-2">
+                                    <i class="fas fa-user-tie"></i>
+                                    Immersive Practice: Teacher Observations
+                                </label>
+                                <textarea 
+                                    id="${noteId}"
+                                    rows="2"
+                                    placeholder="Teacher will write specific observations here..."
+                                    class="w-full bg-transparent border-none focus:ring-0 text-amber-100 italic text-sm placeholder:text-slate-700 resize-none custom-scrollbar relative z-10"
+                                >${item.teacherNote || ''}</textarea>
+                            </div>
+
+                            <!-- Stats & Practice -->
+                            <div class="flex flex-col md:flex-row gap-8 items-end pt-8 border-t border-slate-800/50">
+                                <div class="w-full md:w-1/3">
+                                    <div class="flex justify-between mb-3">
+                                        <span class="text-[10px] uppercase text-slate-500 font-black tracking-widest">Usage Frequency</span>
+                                        <span class="text-xs text-amber-500 font-black">${item.frequency}%</span>
+                                    </div>
+                                    <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+                                        <div class="h-full bg-amber-500 rounded-full transition-all duration-1000" style="width: ${item.frequency}%"></div>
+                                    </div>
+                                </div>
+
+                                <div class="w-full md:w-2/3">
+                                    <div class="relative group">
+                                        <input 
+                                            type="text" 
+                                            id="${itemId}"
+                                            placeholder="Write the primary expression here..."
+                                            class="w-full bg-slate-950 border border-slate-800 rounded-xl py-4 pl-6 pr-14 text-sm focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500/20 transition-all placeholder:text-slate-700"
+                                        >
+                                        <div class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-700 group-focus-within:text-amber-500 transition-colors">
+                                            <i class="fas fa-pen-nib"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+
+                    // Populate Reference Grid
+                    refHtml += `
+                        <div class="bg-slate-900 border border-slate-800 p-6 rounded-xl group hover:border-amber-500/50 transition-colors">
+                            <h4 class="text-xs font-black text-amber-500 mb-2 tracking-widest uppercase">${section.category}</h4>
+                            <div class="mb-4">
+                                <span class="block text-lg font-bold text-slate-100">${item.en}</span>
+                                <span class="block text-sm text-slate-500 italic">${item.pt}</span>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                ${item.extraSituations.map(ex => `
+                                    <span class="text-[10px] px-2 py-1 bg-slate-800 border border-slate-700 rounded text-slate-400">
+                                        ${ex.exp.split('=')[0].trim()}
+                                    </span>
+                                `).join('')}
+                            </div>
+                        </div>
+                    `;
+                });
+
+                mainHtml += `</div></div>`;
+            });
+
+            root.innerHTML = mainHtml;
+            refRoot.innerHTML = refHtml;
+        }
+
+        // Initialize
+        window.onload = renderApp;
+    </script>
+</body>
+</html>
